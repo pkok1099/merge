@@ -1,6 +1,6 @@
 ! Title: Exception Rules
-! Updated: 2026-12-14 18:43:26 UTC
-! Total Rules: 17786
+! Updated: 2026-12-15 22:45:26 UTC
+! Total Rules: 17806
 
 @@#.banner%20ad.$image,domain=dokuo666.blog98.fc2.com
 @@$cookie=__gads,domain=godstoryinfo.com|laweducationinfo.com|rsgames.xyz|vichitrainfo.com
@@ -260,6 +260,7 @@
 @@/\/\d\d\d\d\d$/$xmlhttprequest,script,other,third-party,domain=jujmanga.com
 @@/\/\d{5,7}$/$domain=mylink.*|my1ink.*|myl1nk.*|myli3k.*
 @@/\/cdn\/(files|zone)\d?\//$media,third-party,match-case,stealth=referrer,domain=kimoitv.com
+@@/\/res\/[a-z]\//$third-party,xmlhttprequest,match-case,stealth=referrer,domain=vidy.st
 @@/^https:\/\/127\.0\.0\.1:10039\/\?callback=jQuery[0-9]{20,}_[0-9]{13}&HW&[A-z0-9]{22}==&&0&0&/$stealth=referrer
 @@/^https:\/\/[a-z]\.pussyspace\.(?:com|net)\/(?:yip?|xvs)\/videos\/20\d{4}\/\d{2}\/\d{9}\/(?:original|thumbs_\d{2})\/\d{0,2}(?:\(m=e[0-9A-Za-z]{5,7}(?:aaaa)?\)\(mh=[-_0-9A-Za-z]{16}\))?\d{0,2}\.jpg$/$image,domain=pussyspace.com|pussyspace.net
 @@/^https:\/\/[a-z]\.pussyspace\.(?:com|net)\/(?:yip?|xvs)\/videos\/thumbs169l\/[0-9a-f]{2}\/[0-9a-f]{2}\/[0-9a-f]{2}\/[0-9a-f]{32}(?:-\d)?\/[0-9a-f]{32}\.\d{1,2}\.jpg$/$image,domain=pussyspace.com|pussyspace.net
@@ -514,6 +515,7 @@
 @@/pubads*theguardian.com
 @@/r2/cdn2/*$xmlhttprequest,third-party,stealth=referrer,domain=vidfast.vc|vidup.to
 @@/r6/*$third-party,xmlhttprequest,stealth=referrer,domain=vidy.st
+@@/range/*.$xmlhttprequest,stealth=referrer,domain=play4u.org
 @@/remote_control.php?*&file=$stealth=referrer|ip
 @@/remote_control.php?file=$stealth=referrer|ip
 @@/s_code_acdc.js$domain=adobe.com
@@ -536,8 +538,8 @@
 @@/sites/jquery.adx.js^$script,1p,domain=beaumontenterprise.com|bigrapidsnews.com|ctinsider.com|ctpost.com|darientimes.com|greenwichtime.com|houstonchronicle.com|lmtonline.com|manisteenews.com|michigansthumb.com|middletownpress.com|milfordmirror.com|mrt.com|myjournalcourier.com|ncadvertiser.com|newstimes.com|nhregister.com|ourmidland.com|registercitizen.com|sfchronicle.com|sheltonherald.com|stamfordadvocate.com|statesman.com|theheraldreview.com|thehour.com|theintelligencer.com|theridgefieldpress.com|thetelegraph.com|timesunion.com|trumbulltimes.com|wiltonbulletin.com|yourconroenews.com
 @@/smartechclient.js^$script,to=netcore.co.in|netcoresmartech.com,from=hdfcfund.com
 @@/smarttag.js$~third-party,domain=rte.ie
-@@/sources-with-title?title=*&mediaType=$third-party,xmlhttprequest,stealth=referrer
 @@/sources?id=$xmlhttprequest,stealth=referrer,domain=senshi.to
+@@/sources?title=*&mediaType=$third-party,xmlhttprequest,stealth=referrer
 @@/speedtest/upload.php$domain=speedtest.net
 @@/static/js/video/videojs-contrib-ads.min.js$domain=telegraf.rs|telegraf.tv
 @@/storage/js/*.js$~third-party,domain=wowmail.app|inipulsa.my.id|anon.tools|s-nr.dk
@@ -2525,6 +2527,7 @@
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=abendblatt.de
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=bildderfrau.de
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=morgenpost.de|wp.de
+@@||b.delivery.consentmanager.net/delivery/cmp.php$domain=nordbayern.de
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=siemens-home.bsh-group.com
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=vaillant.de
 @@||b.kavanga.ru/exp?sid=$domain=deita.ru
@@ -4857,6 +4860,7 @@
 @@||consent.cookiebot.com/uc.js$domain=stadtmobil.de
 @@||consent.cookiebot.com/uc.js$domain=steiledema.boxnow.gr
 @@||consent.cookiebot.com/uc.js$domain=steuertipps.de
+@@||consent.cookiebot.com/uc.js$domain=stib-mivb.be
 @@||consent.cookiebot.com/uc.js$domain=stock3.com
 @@||consent.cookiebot.com/uc.js$domain=swspremberg.de
 @@||consent.cookiebot.com/uc.js$domain=tfbank.de
@@ -5207,6 +5211,7 @@
 @@||csrevo.com^$ghide
 @@||css-load.com^$stealth=referrer
 @@||csub.edu/static/js/google-analytics.js
+@@||ct.captcha-delivery.com^$domain=researchgate.net
 @@||ctcdwm.com/live-stream/$subdocument,domain=camsfinder.com
 @@||cts.snmmd.nl/lib/js/advertising.js
 @@||ctv.ca/players/mediaplayer/*/comscorebeacon.js
@@ -6144,6 +6149,7 @@
 @@||essentiallysports.com^$stealth=dpi
 @@||estaticos.*/elementosWeb/ew/js/multimedia/player/videojs-contrib-ads/videojs.ads.min.js$xhr,domain=diaridegirona.cat|diariodeibiza.es|diariodemallorca.es|diarioinformacion.com|eldia.es|emporda.info|farodevigo.es|laopinioncoruna.es|laopiniondemalaga.es|laopiniondemurcia.es|laopiniondezamora.es|laprovincia.es|levante-emv.com|lne.es|mallorcazeitung.es|regio7.cat|superdeporte.es
 @@||estore.sonymobile.com/*-epp/?refid=$third-party,stealth=referrer
+@@||esube.iskur.gov.tr^$stealth=dpi
 @@||et.novelgames.com/ads.js?adTagUrl=
 @@||et.twyn.com/yocoptstate$domain=youronlinechoices.com
 @@||etalonline.by^$stealth=dpi
@@ -9577,6 +9583,7 @@
 @@||integrations.fitanalytics.com/shop/bergfreunde/pdp.js$domain=bergfreunde.de|berg-freunde.at|berg-freunde.ch|bergfreunde.nl|bergfreunde.be|bergfreunde.it|bergfreunde.es|bergfreunde.eu|bergfreunde.dk|bergfreunde.se|bergfreunde.no|bergfreunde.fi|alpinetrek.co.uk|alpiniste.fr|campz.ie
 @@||integrations.fitanalytics.com/shop/modivo/pdp.js$domain=modivo.*
 @@||intelcorporationproductione*.org.coveo.com/rest/search/$stealth=3p-auth
+@@||intercelestial.com/wp-content/themes/sore/main.css?ver=8.4.2|$css,1p
 @@||interfans.org^$generichide
 @@||interia.hit.gemius.pl/hitredir/$domain=interia.pl
 @@||interia.hit.gemius.pl/redot.gif?$domain=m.interia.pl
@@ -9688,6 +9695,7 @@
 @@||javboys.com^$generichide
 @@||javbucks.com^$css,domain=javhd.com
 @@||javcl.com^$generichide
+@@||javcoco.vip^$generichide
 @@||javfinder.id$elemhide
 @@||javhoho.com^$generichide
 @@||javmost.com/ad*.php$frame,1p
@@ -12654,8 +12662,20 @@
 @@||pagead2.googlesyndication.com^*/show_ads_impl.js$script,domain=extremereportbot.com
 @@||pages.dev^$stealth=referrer
 @@||pahe.*^$ghide
+@@||pahe.plus/assets/methods/paypal.png|$image,1p
+@@||pahe.plus/assets/methods/webmoney.png|$image,1p
+@@||pahe.plus/build/css/dashboard.min.css?ver=6.6.3|$css,1p
 @@||pahe.plus/build/js/dashboard.min.js?ver=6.6.3|$script,1p
+@@||pahe.plus/cloud_theme/build/css/styles.min.css?ver=6.6.3|$css,1p
+@@||pahe.plus/cloud_theme/build/img/chart.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/cloud.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/footer.jpg|$image,1p
+@@||pahe.plus/cloud_theme/build/img/header.jpg|$image,1p
+@@||pahe.plus/cloud_theme/build/img/spritesheet.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/world-map.png|$image,1p
 @@||pahe.plus/cloud_theme/build/js/script.min.js?ver=6.6.3|$script,1p
+@@||pahe.plus/cloud_theme/img/right-arrow.png|$image,1p
+@@||pahe.plus/favicon.ico|$image,1p
 @@||pahe.plus/links/go|$xhr,1p
 @@||pakkotoisto.com/js/siropu/am/ads.min.js$domain=pakkotoisto.com
 @@||paktech2.com^$ghide
@@ -15162,7 +15182,7 @@
 @@||ssl.p.jwpcdn.com/player/v/*/vast.js$xmlhttprequest,domain=idlixvip.asia
 @@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$domain=kavero.biz
 @@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$domain=playmate.to
-@@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$script,domain=vidara.to|vidara.so|xca.cymru|vindaz.shop|vidmatrixa.com|vidchampions.com|vidavaca.cc|calyro.biz|vidarae.live|vidwara.cc|vidwara.fit|viderea.site|gaqghe.com|gasobni.com|sugbaioug.com|g8w90qhngo.com|as9u7bgh9.com|gobsao8u.com|fhjabs.com|vvaassjjav.xyz|goqbiqgfas.com
+@@||ssl.p.jwpcdn.com/player/v/8.36.2/googima.js$script,domain=vidara.to|vidara.so|xca.cymru|vindaz.shop|vidmatrixa.com|vidchampions.com|vidavaca.cc|calyro.biz|vidarae.live|vidwara.cc|vidwara.fit|viderea.site|gaqghe.com|gasobni.com|sugbaioug.com|g8w90qhngo.com|as9u7bgh9.com|gobsao8u.com|fhjabs.com|vvaassjjav.xyz|goqbiqgfas.com|pioqthn.com
 @@||ssl.p.jwpcdn.com^$domain=bdsmstreak.com
 @@||ssl.pstatic.net/static.news/mnews/resources/*/js/generated/statistics_jquery.js
 @@||ssl.sdcdn.com/cms/ads/*$domain=stardoll.com
@@ -15727,7 +15747,7 @@
 @@||t.send.vt.edu/r/?id=$removeparam=utm_medium
 @@||t.send.vt.edu/r/?id=$removeparam=utm_source
 @@||t2.hulu.com/*/adinteraction^$domain=player.hulu.com
-@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk38.com
+@@||t24yedekyayin36.xyz/*.jpg$stealth=referrer,domain=taraftarium24bjk39.com
 @@||t7z.cupid.iqiyi.com/show2?e$domain=m.iqiyi.com
 @@||t8cdn.com/js/lazyload.min.js$script,domain=tube8.*
 @@||t8cdn.com/js/lazyload.min.js$script,domain=tube8.biz|tube8.blog|tube8.buzz|tube8.club|tube8.co|tube8.com|tube8.cool|tube8.democrat|tube8.fyi|tube8.info|tube8.maison|tube8.name|tube8.net|tube8.ninja|tube8.online|tube8.org|tube8.pink|tube8.plus|tube8.red|tube8.rocks|tube8.rodeo|tube8.shiksha|tube8.site|tube8.social|tube8.space|tube8.store|tube8.tech|tube8.tel|tube8.today|tube8.vg|tube8.video|tube8.vip|tube8.works|tube8.wtf|tube8.zone
